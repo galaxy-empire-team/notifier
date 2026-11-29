@@ -43,7 +43,10 @@ func run() error {
 	notificationService := notificationservice.New(notificationStorage)
 
 	// initialize http server
-	httpServer := httpserver.New(app.ComponentLogger("httpserver"))
+	httpServer, err := httpserver.New(cfg.Cypher, app.ComponentLogger("httpserver"))
+	if err != nil {
+		return fmt.Errorf("httpserver.New(): %w", err)
+	}
 
 	httpServer.RegisterRoutes(notificationService)
 

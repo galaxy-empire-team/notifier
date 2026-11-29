@@ -10,6 +10,7 @@ type Config struct {
 	Server Server `envconfig:"SERVER"`
 	PgConn PgConn `envconfig:"PG"`
 	App    App    `envconfig:"APP"`
+	Cypher Cypher `envconfig:"CYPHER"`
 }
 
 func New() (Config, error) {

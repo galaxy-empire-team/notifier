@@ -5,6 +5,7 @@ go 1.24.0
 require (
 	github.com/galaxy-empire-team/bridge-api v0.0.0-20260222100216-979e37c82239
 	github.com/gin-gonic/gin v1.10.0
+	github.com/golang-jwt/jwt/v5 v5.3.1
 	github.com/google/uuid v1.6.0
 	github.com/jackc/pgx/v5 v5.8.0
 	github.com/kelseyhightower/envconfig v1.4.0
